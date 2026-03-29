@@ -1,0 +1,83 @@
+{
+    "career_advice": {
+        "title": "Consejos Profesionales en",
+        "native_tongue": "Tu Idioma Nativo",
+        "description": "Los matices profesionales a menudo se pierden en la traducción. Pathlight habla más de 40 idiomas con fluidez, asegurando que el contexto cultural y la terminología específica sean precisos, sin importar de dónde seas.",
+        "global_reach": "Alcance Global",
+        "more": "más",
+        "example_question": "¿Cuáles son los mejores trabajos para alguien creativo?",
+        "example_answer": "Para una persona creativa, las opciones son vastas. Basado en tus intereses previos en tecnología, podrías considerar Diseño UX/UI o Desarrollo Frontend..."
+    },
+    "nav": {
+        "features": "Características",
+        "how_it_works": "Cómo Funciona",
+        "guides": "Nuestros ÍCONOS",
+        "dashboard": "Panel de Llamadas",
+        "login": "Iniciar Sesión",
+        "logout": "Cerrar Sesión",
+        "s_login": "Estudiante",
+        "a_login": "Administrador"
+    },
+    "home": {
+        "hero": {
+            "new_support": "Nuevo: Soporte en vivo 24/7",
+            "title_prefix": "El Primer",
+            "title_suffix": "ÍCONO de Carrera con IA del Mundo.",
+            "description": "Experimenta el futuro de la salud mental y el apoyo profesional. Elige un ICONO que resuene contigo y obtén apoyo en tiempo real y sin juicios para la escuela, el estrés y la vida.",
+            "try_free": "Pruébalo Gratis",
+            "see_features": "Ver Características",
+            "select_preview": "Selecciona tu ÍCONO para previsualizar",
+            "tap_to_chat": "Toca el botón de llamada para chatear",
+            "ai_icon": "ÍCONO IA"
+        },
+        "trust": {
+            "joining_forces": "Uniendo fuerzas con escuelas innovadoras"
+        },
+        "guides": {
+            "title": "Conoce a tus ICONS",
+            "description": "La salud mental no es talla única. Nuestra plataforma ofrece una gama de personalidades de IA modeladas según estilos reales de consejería.",
+            "meet": "Conocer"
+        },
+        "features": {
+            "title": "Plataforma Completa de Bienestar Estudiantil",
+            "description": "Combinando interacción avanzada de avatares con protocolos de seguridad clínica.",
+            "f1_title": "Llamadas de Avatar en Vivo",
+            "f1_desc": "Interacción cara a cara para una conexión más humana.",
+            "f2_title": "Análisis de Sentimiento",
+            "f2_desc": "Seguimiento del estado de ánimo en tiempo real para identificar el agotamiento temprano.",
+            "f3_title": "Escalada de Crisis",
+            "f3_desc": "Detecta riesgos graves y alerta a profesionales humanos al instante.",
+            "f4_title": "Afrontamiento Personalizado",
+            "f4_desc": "Ejercicios de respiración, diario y consejos adaptados.",
+            "f5_title": "Coincidencia de Recursos",
+            "f5_desc": "Conecta a los estudiantes con los recursos escolares existentes al instante.",
+            "f6_title": "100% Anónimo",
+            "f6_desc": "Los estudiantes pueden abrirse sin miedo al juicio o estigma."
+        },
+        "footer": {
+            "rights_reserved": "Pathlight AI Inc. Todos los derechos reservados."
+        }
+    },
+    "dashboard": {
+        "welcome": "¡Bienvenido, {{name}}!",
+        "subtitle": "Elige tu consejero de IA y comienza una sesión personalizada.",
+        "choose_counselor": "Elige tu Consejero",
+        "start_session": "Iniciar Sesión",
+        "coming_soon": "Próximamente",
+        "available": "Disponible 24/7",
+        "available_desc": "Conecta con tu consejero de IA en cualquier momento",
+        "private": "100% Privado",
+        "private_desc": "Tus conversaciones son completamente confidenciales",
+        "personalized": "Personalizado",
+        "personalized_desc": "Apoyo adaptado a tus necesidades únicas",
+        "sidebar": {
+            "counseling": "Consejería",
+            "history": "Historial de Sesiones",
+            "settings": "Ajustes",
+            "sign_out": "Cerrar Sesión"
+        },
+        "header": {
+            "title": "Sesión de Consejería con IA"
+        }
+    }
+}
